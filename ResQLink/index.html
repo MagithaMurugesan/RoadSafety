@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10263f"><title>Dashboard | ResQLink</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark"><i class="bi bi-heart-pulse-fill"></i></span><span>ResQ<span class="brand-light">Link</span><small>ROAD EMERGENCY ASSIST</small></span></a>
+    <div class="nav-caption">WORKSPACE</div>
+    <nav class="side-nav">
+      <a class="nav-link active" href="index.html"><i class="bi bi-grid-1x2"></i> Dashboard</a>
+      <a class="nav-link" href="hospitals.html"><i class="bi bi-hospital"></i> Find Hospitals</a>
+      <a class="nav-link" href="sos.html"><i class="bi bi-broadcast-pin"></i> Emergency SOS</a>
+      <a class="nav-link" href="contacts.html"><i class="bi bi-people"></i> Family Contacts</a>
+      <a class="nav-link" href="medical-profile.html"><i class="bi bi-person-vcard"></i> Medical Profile</a>
+      <a class="nav-link" href="offline.html"><i class="bi bi-wifi-off"></i> Offline Emergency</a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="sidebar-help"><span class="help-icon"><i class="bi bi-shield-check"></i></span><div><strong>Here when it matters</strong><small>Keep your details up to date.</small></div></div>
+      <div class="sidebar-foot">ResQLink prototype <span>v1.0</span></div>
+    </div>
+  </aside>
+  <main class="main-content">
+    <header class="topbar"><button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><i class="bi bi-list"></i></button><div class="crumb"><span>ResQLink</span><i class="bi bi-chevron-right"></i><strong>Dashboard</strong></div><div class="topbar-right"><span class="system-status"><i></i> Demo mode</span><a class="avatar" href="medical-profile.html" aria-label="Medical profile"><i class="bi bi-person"></i></a></div></header>
+    <div class="page-wrap">
+      <section class="welcome-row"><div><div class="eyebrow">YOUR SAFETY, CONNECTED</div><h1>Emergency Help, <span>When Every Second Matters</span></h1><p class="page-subtitle">Find nearby care, keep important information close, and review emergency tools in one place.</p></div><div class="location-pill"><i class="bi bi-geo-alt"></i><div><small>YOUR LOCATION</small><span id="dashboardLocation">Location not shared</span></div><button class="icon-btn" id="locationButton" title="Use current location"><i class="bi bi-crosshair"></i></button></div></section>
+      <section class="hero-card">
+        <div class="hero-copy"><span class="hero-label"><i class="bi bi-lightning-charge-fill"></i> EMERGENCY ASSISTANCE</span><h2>Help starts with being prepared.</h2><p>Open the SOS page to preview its 15-second cancellation countdown. This prototype does not send an emergency alert.</p><a class="btn btn-light hero-action" href="sos.html"><i class="bi bi-broadcast-pin"></i> Start 15-second SOS demo <i class="bi bi-arrow-up-right"></i></a></div>
+        <a class="sos-orb" href="sos.html" aria-label="Open SOS page"><span>SOS</span><small>GET HELP</small></a>
+        <div class="hero-decoration"><i class="bi bi-plus-lg"></i></div>
+      </section>
+      <section class="section-block">
+        <div class="section-heading"><div><h2>Emergency tools</h2><p>Explore each available ResQLink feature.</p></div><span class="section-note"><i class="bi bi-shield-lock"></i> Local demo · not an emergency service</span></div>
+        <div class="row g-3 quick-grid">
+          <div class="col-12 col-sm-6 col-xl-4"><a class="quick-card" href="hospitals.html"><span class="quick-icon icon-blue"><i class="bi bi-hospital"></i></span><h3>Hospital finder &amp; map</h3><p>Search API facilities, filter by care type, and view GPS/map tools.</p><span class="card-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
+          <div class="col-12 col-sm-6 col-xl-4"><a class="quick-card" href="sos.html"><span class="quick-icon icon-red"><i class="bi bi-broadcast-pin"></i></span><h3>Emergency SOS</h3><p>Try the 15-second cancellation countdown; no alert is sent.</p><span class="card-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
+          <div class="col-12 col-sm-6 col-xl-4"><a class="quick-card" href="contacts.html"><span class="quick-icon icon-blue"><i class="bi bi-people"></i></span><h3>Family contacts</h3><p>Add, edit, and remove contacts saved in this browser.</p><span class="card-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
+          <div class="col-12 col-sm-6 col-xl-4"><a class="quick-card" href="medical-profile.html"><span class="quick-icon icon-teal"><i class="bi bi-person-vcard"></i></span><h3>Medical profile &amp; QR</h3><p>Save health details locally and generate a downloadable QR code.</p><span class="card-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
+          <div class="col-12 col-sm-6 col-xl-4"><a class="quick-card" href="offline.html"><span class="quick-icon icon-amber"><i class="bi bi-wifi-off"></i></span><h3>Saved emergency info</h3><p>Review local information; this is not full offline functionality.</p><span class="card-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
+          <div class="col-12 col-sm-6 col-xl-4"><a class="quick-card" href="hospitals.html#mapSection"><span class="quick-icon icon-teal"><i class="bi bi-geo-alt"></i></span><h3>GPS &amp; hospital map</h3><p>Request your location and view available hospital map markers.</p><span class="card-arrow"><i class="bi bi-arrow-up-right"></i></span></a></div>
+        </div>
+      </section>
+      <section class="row g-3 dashboard-lower">
+        <div class="col-12 col-xl-7"><div class="panel-card activity-panel"><div class="section-heading"><div><h2>Recent activity</h2><p>Your recent actions on this device.</p></div><span class="demo-tag">DEMO</span></div><div id="recentActivity" class="activity-list"></div></div></div>
+        <div class="col-12 col-xl-5"><div class="panel-card numbers-panel"><div class="section-heading"><div><h2>Emergency numbers</h2><p>Call directly from your phone.</p></div><i class="bi bi-telephone-inbound number-heading-icon"></i></div><a class="number-row" href="tel:112"><span class="number-badge">112</span><span><strong>National Emergency Number</strong><small>Police, fire &amp; medical response</small></span><i class="bi bi-telephone"></i></a><a class="number-row" href="tel:108"><span class="number-badge">108</span><span><strong>Ambulance</strong><small>Emergency medical transport</small></span><i class="bi bi-telephone"></i></a><div class="number-disclaimer"><i class="bi bi-info-circle"></i> For a real emergency, call your local emergency services.</div></div></div>
+      </section>
+      <section class="panel-card voice-panel"><div class="voice-copy"><span class="quick-icon icon-blue"><i class="bi bi-mic"></i></span><div><h2>Find help by voice</h2><p>Speak a town or village name to start a hospital search.</p></div></div><form class="voice-search-form" data-voice-form action="hospitals.html"><label class="visually-hidden" for="voiceTown">Enter your town or village</label><input id="voiceTown" name="q" class="form-control" placeholder="Enter your town or village"><select class="form-select voice-language" aria-label="Voice search language"><option value="en-IN">English</option><option value="ta-IN">தமிழ் (Tamil)</option></select><button class="btn btn-primary mic-button" type="button" data-mic-button aria-label="Start voice search"><i class="bi bi-mic-fill"></i></button><button class="btn btn-primary search-submit" type="submit">Search</button></form><p class="voice-message" data-voice-message aria-live="polite">Manual search is always available.</p></section>
+      <footer class="page-footer"><span>ResQLink · Road accident emergency assistance</span><span>Prototype only · Not a substitute for emergency services</span></footer>
+    </div>
+  </main>
+</div>
+<div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="js/app.js"></script><script src="js/voice.js"></script>
+</body></html>

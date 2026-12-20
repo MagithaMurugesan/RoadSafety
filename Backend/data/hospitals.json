@@ -1,0 +1,626 @@
+{
+  "demo_data": true,
+  "notice": "All 55 facilities, phone numbers, addresses and locations are fictional illustrative demo data. They are not real medical facilities and are not connected to emergency services.",
+  "hospitals": [
+    {
+      "id": "demo-salem-trauma-001",
+      "hospital_name": "Demo Salem Trauma Care Centre",
+      "district": "Salem",
+      "city": "Salem",
+      "address": "Illustrative address, Salem, Tamil Nadu",
+      "category": "Trauma",
+      "phone": "+91-00000-00001",
+      "location": {
+        "latitude": 11.6643,
+        "longitude": 78.1460
+      },
+      "is_demo": true
+    },
+    {
+      "id": "demo-salem-maternity-002",
+      "hospital_name": "Demo Salem Maternity Centre",
+      "district": "Salem",
+      "city": "Salem",
+      "address": "Illustrative address, Salem, Tamil Nadu",
+      "category": "Maternity",
+      "phone": "+91-00000-00002",
+      "location": {
+        "latitude": 11.6680,
+        "longitude": 78.1510
+      },
+      "is_demo": true
+    },
+    {
+      "id": "demo-salem-snakebite-003",
+      "hospital_name": "Demo Salem Snake Bite Clinic",
+      "district": "Salem",
+      "city": "Salem",
+      "address": "Illustrative address, Salem, Tamil Nadu",
+      "category": "Snake Bite",
+      "phone": "+91-00000-00003",
+      "location": {
+        "latitude": 11.6590,
+        "longitude": 78.1400
+      },
+      "is_demo": true
+    },
+    {
+      "id": "demo-salem-general-004",
+      "hospital_name": "Demo Salem General Emergency Unit",
+      "district": "Salem",
+      "city": "Salem",
+      "address": "Illustrative address, Salem, Tamil Nadu",
+      "category": "General",
+      "phone": "+91-00000-00004",
+      "location": {
+        "latitude": 11.6710,
+        "longitude": 78.1430
+      },
+      "is_demo": true
+    },
+    {
+      "id": "demo-erode-trauma-005",
+      "hospital_name": "Demo Erode Roadside Trauma Unit",
+      "district": "Erode",
+      "city": "Erode",
+      "address": "Illustrative address, Erode, Tamil Nadu",
+      "category": "Trauma",
+      "phone": "+91-00000-00005",
+      "location": {
+        "latitude": 11.3410,
+        "longitude": 77.7170
+      },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-salem-001",
+      "hospital_name": "Demo Salem District Trauma Unit",
+      "district": "Salem",
+      "city": "Salem",
+      "address": "Illustrative Plot 101, Salem, Salem District, Tamil Nadu",
+      "category": "Trauma",
+      "phone": "+91-00000-10001",
+      "location": { "latitude": 11.6680, "longitude": 78.1390 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-salem-002",
+      "hospital_name": "Demo Attur General Emergency Centre",
+      "district": "Salem",
+      "city": "Attur",
+      "address": "Illustrative Plot 102, Attur, Salem District, Tamil Nadu",
+      "category": "General Emergency",
+      "phone": "+91-00000-10002",
+      "location": { "latitude": 11.5980, "longitude": 78.6020 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-salem-003",
+      "hospital_name": "Demo Mettur Maternity Centre",
+      "district": "Salem",
+      "city": "Mettur",
+      "address": "Illustrative Plot 103, Mettur, Salem District, Tamil Nadu",
+      "category": "Maternity",
+      "phone": "+91-00000-10003",
+      "location": { "latitude": 11.7870, "longitude": 77.8000 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-salem-004",
+      "hospital_name": "Demo Omalur Snake Bite Clinic",
+      "district": "Salem",
+      "city": "Omalur",
+      "address": "Illustrative Plot 104, Omalur, Salem District, Tamil Nadu",
+      "category": "Snake Bite",
+      "phone": "+91-00000-10004",
+      "location": { "latitude": 11.7410, "longitude": 78.0450 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-salem-005",
+      "hospital_name": "Demo Sankagiri Multi-Speciality Centre",
+      "district": "Salem",
+      "city": "Sankagiri",
+      "address": "Illustrative Plot 105, Sankagiri, Salem District, Tamil Nadu",
+      "category": "Multi-Speciality",
+      "phone": "+91-00000-10005",
+      "location": { "latitude": 11.4770, "longitude": 77.8690 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-coimbatore-001",
+      "hospital_name": "Demo Coimbatore Emergency Care Centre",
+      "district": "Coimbatore",
+      "city": "Coimbatore",
+      "address": "Illustrative Plot 201, Coimbatore, Coimbatore District, Tamil Nadu",
+      "category": "Emergency Care",
+      "phone": "+91-00000-10006",
+      "location": { "latitude": 11.0168, "longitude": 76.9558 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-coimbatore-002",
+      "hospital_name": "Demo Pollachi Trauma Centre",
+      "district": "Coimbatore",
+      "city": "Pollachi",
+      "address": "Illustrative Plot 202, Pollachi, Coimbatore District, Tamil Nadu",
+      "category": "Trauma",
+      "phone": "+91-00000-10007",
+      "location": { "latitude": 10.6580, "longitude": 77.0080 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-coimbatore-003",
+      "hospital_name": "Demo Mettupalayam General Emergency Unit",
+      "district": "Coimbatore",
+      "city": "Mettupalayam",
+      "address": "Illustrative Plot 203, Mettupalayam, Coimbatore District, Tamil Nadu",
+      "category": "General Emergency",
+      "phone": "+91-00000-10008",
+      "location": { "latitude": 11.3000, "longitude": 76.9340 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-coimbatore-004",
+      "hospital_name": "Demo Valparai Maternity Centre",
+      "district": "Coimbatore",
+      "city": "Valparai",
+      "address": "Illustrative Plot 204, Valparai, Coimbatore District, Tamil Nadu",
+      "category": "Maternity",
+      "phone": "+91-00000-10009",
+      "location": { "latitude": 10.3260, "longitude": 76.9550 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-coimbatore-005",
+      "hospital_name": "Demo Sulur Snake Bite Response Unit",
+      "district": "Coimbatore",
+      "city": "Sulur",
+      "address": "Illustrative Plot 205, Sulur, Coimbatore District, Tamil Nadu",
+      "category": "Snake Bite",
+      "phone": "+91-00000-10010",
+      "location": { "latitude": 11.0250, "longitude": 77.1250 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-erode-001",
+      "hospital_name": "Demo Erode General Emergency Centre",
+      "district": "Erode",
+      "city": "Erode",
+      "address": "Illustrative Plot 301, Erode, Erode District, Tamil Nadu",
+      "category": "General Emergency",
+      "phone": "+91-00000-10011",
+      "location": { "latitude": 11.3500, "longitude": 77.7250 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-erode-002",
+      "hospital_name": "Demo Bhavani Trauma Unit",
+      "district": "Erode",
+      "city": "Bhavani",
+      "address": "Illustrative Plot 302, Bhavani, Erode District, Tamil Nadu",
+      "category": "Trauma",
+      "phone": "+91-00000-10012",
+      "location": { "latitude": 11.4460, "longitude": 77.6830 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-erode-003",
+      "hospital_name": "Demo Gobichettipalayam Maternity Centre",
+      "district": "Erode",
+      "city": "Gobichettipalayam",
+      "address": "Illustrative Plot 303, Gobichettipalayam, Erode District, Tamil Nadu",
+      "category": "Maternity",
+      "phone": "+91-00000-10013",
+      "location": { "latitude": 11.4540, "longitude": 77.4420 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-erode-004",
+      "hospital_name": "Demo Perundurai Multi-Speciality Unit",
+      "district": "Erode",
+      "city": "Perundurai",
+      "address": "Illustrative Plot 304, Perundurai, Erode District, Tamil Nadu",
+      "category": "Multi-Speciality",
+      "phone": "+91-00000-10014",
+      "location": { "latitude": 11.2740, "longitude": 77.5880 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-madurai-001",
+      "hospital_name": "Demo Madurai Trauma Care Unit",
+      "district": "Madurai",
+      "city": "Madurai",
+      "address": "Illustrative Plot 401, Madurai, Madurai District, Tamil Nadu",
+      "category": "Trauma",
+      "phone": "+91-00000-10015",
+      "location": { "latitude": 9.9252, "longitude": 78.1198 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-madurai-002",
+      "hospital_name": "Demo Melur General Emergency Unit",
+      "district": "Madurai",
+      "city": "Melur",
+      "address": "Illustrative Plot 402, Melur, Madurai District, Tamil Nadu",
+      "category": "General Emergency",
+      "phone": "+91-00000-10016",
+      "location": { "latitude": 10.0320, "longitude": 78.3400 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-madurai-003",
+      "hospital_name": "Demo Usilampatti Snake Bite Clinic",
+      "district": "Madurai",
+      "city": "Usilampatti",
+      "address": "Illustrative Plot 403, Usilampatti, Madurai District, Tamil Nadu",
+      "category": "Snake Bite",
+      "phone": "+91-00000-10017",
+      "location": { "latitude": 9.9690, "longitude": 77.7870 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-madurai-004",
+      "hospital_name": "Demo Thirumangalam Maternity Centre",
+      "district": "Madurai",
+      "city": "Thirumangalam",
+      "address": "Illustrative Plot 404, Thirumangalam, Madurai District, Tamil Nadu",
+      "category": "Maternity",
+      "phone": "+91-00000-10018",
+      "location": { "latitude": 9.8250, "longitude": 77.9860 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-madurai-005",
+      "hospital_name": "Demo Vadipatti Emergency Care Centre",
+      "district": "Madurai",
+      "city": "Vadipatti",
+      "address": "Illustrative Plot 405, Vadipatti, Madurai District, Tamil Nadu",
+      "category": "Emergency Care",
+      "phone": "+91-00000-10019",
+      "location": { "latitude": 10.0840, "longitude": 77.9620 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-tiruchirappalli-001",
+      "hospital_name": "Demo Tiruchirappalli General Emergency Unit",
+      "district": "Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "address": "Illustrative Plot 501, Tiruchirappalli, Tiruchirappalli District, Tamil Nadu",
+      "category": "General Emergency",
+      "phone": "+91-00000-10020",
+      "location": { "latitude": 10.7905, "longitude": 78.7047 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-tiruchirappalli-002",
+      "hospital_name": "Demo Srirangam Maternity Centre",
+      "district": "Tiruchirappalli",
+      "city": "Srirangam",
+      "address": "Illustrative Plot 502, Srirangam, Tiruchirappalli District, Tamil Nadu",
+      "category": "Maternity",
+      "phone": "+91-00000-10021",
+      "location": { "latitude": 10.8620, "longitude": 78.6960 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-tiruchirappalli-003",
+      "hospital_name": "Demo Manapparai Trauma Unit",
+      "district": "Tiruchirappalli",
+      "city": "Manapparai",
+      "address": "Illustrative Plot 503, Manapparai, Tiruchirappalli District, Tamil Nadu",
+      "category": "Trauma",
+      "phone": "+91-00000-10022",
+      "location": { "latitude": 10.6060, "longitude": 78.4250 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-tiruchirappalli-004",
+      "hospital_name": "Demo Lalgudi Snake Bite Response Centre",
+      "district": "Tiruchirappalli",
+      "city": "Lalgudi",
+      "address": "Illustrative Plot 504, Lalgudi, Tiruchirappalli District, Tamil Nadu",
+      "category": "Snake Bite",
+      "phone": "+91-00000-10023",
+      "location": { "latitude": 10.8750, "longitude": 78.8200 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-tiruchirappalli-005",
+      "hospital_name": "Demo Thuraiyur Multi-Speciality Unit",
+      "district": "Tiruchirappalli",
+      "city": "Thuraiyur",
+      "address": "Illustrative Plot 505, Thuraiyur, Tiruchirappalli District, Tamil Nadu",
+      "category": "Multi-Speciality",
+      "phone": "+91-00000-10024",
+      "location": { "latitude": 11.1500, "longitude": 78.6000 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-chennai-001",
+      "hospital_name": "Demo Chennai Central Trauma Unit",
+      "district": "Chennai",
+      "city": "Chennai",
+      "address": "Illustrative Plot 601, Chennai, Chennai District, Tamil Nadu",
+      "category": "Trauma",
+      "phone": "+91-00000-10025",
+      "location": { "latitude": 13.0827, "longitude": 80.2707 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-chennai-002",
+      "hospital_name": "Demo Chennai North General Emergency Centre",
+      "district": "Chennai",
+      "city": "Chennai",
+      "address": "Illustrative Plot 602, Chennai, Chennai District, Tamil Nadu",
+      "category": "General Emergency",
+      "phone": "+91-00000-10026",
+      "location": { "latitude": 13.1160, "longitude": 80.2890 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-chennai-003",
+      "hospital_name": "Demo Chennai South Maternity Unit",
+      "district": "Chennai",
+      "city": "Chennai",
+      "address": "Illustrative Plot 603, Chennai, Chennai District, Tamil Nadu",
+      "category": "Maternity",
+      "phone": "+91-00000-10027",
+      "location": { "latitude": 12.9790, "longitude": 80.2200 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-chennai-004",
+      "hospital_name": "Demo Chennai East Snake Bite Clinic",
+      "district": "Chennai",
+      "city": "Chennai",
+      "address": "Illustrative Plot 604, Chennai, Chennai District, Tamil Nadu",
+      "category": "Snake Bite",
+      "phone": "+91-00000-10028",
+      "location": { "latitude": 13.0490, "longitude": 80.2940 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-chennai-005",
+      "hospital_name": "Demo Chennai Multi-Speciality Centre",
+      "district": "Chennai",
+      "city": "Chennai",
+      "address": "Illustrative Plot 605, Chennai, Chennai District, Tamil Nadu",
+      "category": "Multi-Speciality",
+      "phone": "+91-00000-10029",
+      "location": { "latitude": 13.0100, "longitude": 80.2360 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-tiruppur-001",
+      "hospital_name": "Demo Tiruppur Emergency Care Unit",
+      "district": "Tiruppur",
+      "city": "Tiruppur",
+      "address": "Illustrative Plot 701, Tiruppur, Tiruppur District, Tamil Nadu",
+      "category": "Emergency Care",
+      "phone": "+91-00000-10030",
+      "location": { "latitude": 11.1085, "longitude": 77.3411 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-tiruppur-002",
+      "hospital_name": "Demo Udumalaipettai Trauma Centre",
+      "district": "Tiruppur",
+      "city": "Udumalaipettai",
+      "address": "Illustrative Plot 702, Udumalaipettai, Tiruppur District, Tamil Nadu",
+      "category": "Trauma",
+      "phone": "+91-00000-10031",
+      "location": { "latitude": 10.5880, "longitude": 77.2470 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-tiruppur-003",
+      "hospital_name": "Demo Dharapuram General Emergency Unit",
+      "district": "Tiruppur",
+      "city": "Dharapuram",
+      "address": "Illustrative Plot 703, Dharapuram, Tiruppur District, Tamil Nadu",
+      "category": "General Emergency",
+      "phone": "+91-00000-10032",
+      "location": { "latitude": 10.7380, "longitude": 77.5200 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-namakkal-001",
+      "hospital_name": "Demo Namakkal Maternity Centre",
+      "district": "Namakkal",
+      "city": "Namakkal",
+      "address": "Illustrative Plot 801, Namakkal, Namakkal District, Tamil Nadu",
+      "category": "Maternity",
+      "phone": "+91-00000-10033",
+      "location": { "latitude": 11.2190, "longitude": 78.1670 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-namakkal-002",
+      "hospital_name": "Demo Tiruchengode Snake Bite Unit",
+      "district": "Namakkal",
+      "city": "Tiruchengode",
+      "address": "Illustrative Plot 802, Tiruchengode, Namakkal District, Tamil Nadu",
+      "category": "Snake Bite",
+      "phone": "+91-00000-10034",
+      "location": { "latitude": 11.3800, "longitude": 77.9300 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-namakkal-003",
+      "hospital_name": "Demo Rasipuram Multi-Speciality Centre",
+      "district": "Namakkal",
+      "city": "Rasipuram",
+      "address": "Illustrative Plot 803, Rasipuram, Namakkal District, Tamil Nadu",
+      "category": "Multi-Speciality",
+      "phone": "+91-00000-10035",
+      "location": { "latitude": 11.4600, "longitude": 78.1800 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-dharmapuri-001",
+      "hospital_name": "Demo Dharmapuri Emergency Care Unit",
+      "district": "Dharmapuri",
+      "city": "Dharmapuri",
+      "address": "Illustrative Plot 901, Dharmapuri, Dharmapuri District, Tamil Nadu",
+      "category": "Emergency Care",
+      "phone": "+91-00000-10036",
+      "location": { "latitude": 12.1270, "longitude": 78.1570 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-dharmapuri-002",
+      "hospital_name": "Demo Harur Trauma Response Centre",
+      "district": "Dharmapuri",
+      "city": "Harur",
+      "address": "Illustrative Plot 902, Harur, Dharmapuri District, Tamil Nadu",
+      "category": "Trauma",
+      "phone": "+91-00000-10037",
+      "location": { "latitude": 12.0500, "longitude": 78.4800 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-dharmapuri-003",
+      "hospital_name": "Demo Palacode General Emergency Unit",
+      "district": "Dharmapuri",
+      "city": "Palacode",
+      "address": "Illustrative Plot 903, Palacode, Dharmapuri District, Tamil Nadu",
+      "category": "General Emergency",
+      "phone": "+91-00000-10038",
+      "location": { "latitude": 12.3000, "longitude": 78.0700 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-thanjavur-001",
+      "hospital_name": "Demo Thanjavur Maternity Centre",
+      "district": "Thanjavur",
+      "city": "Thanjavur",
+      "address": "Illustrative Plot 1001, Thanjavur, Thanjavur District, Tamil Nadu",
+      "category": "Maternity",
+      "phone": "+91-00000-10039",
+      "location": { "latitude": 10.7870, "longitude": 79.1378 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-thanjavur-002",
+      "hospital_name": "Demo Kumbakonam Snake Bite Clinic",
+      "district": "Thanjavur",
+      "city": "Kumbakonam",
+      "address": "Illustrative Plot 1002, Kumbakonam, Thanjavur District, Tamil Nadu",
+      "category": "Snake Bite",
+      "phone": "+91-00000-10040",
+      "location": { "latitude": 10.9620, "longitude": 79.3910 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-thanjavur-003",
+      "hospital_name": "Demo Pattukkottai Multi-Speciality Unit",
+      "district": "Thanjavur",
+      "city": "Pattukkottai",
+      "address": "Illustrative Plot 1003, Pattukkottai, Thanjavur District, Tamil Nadu",
+      "category": "Multi-Speciality",
+      "phone": "+91-00000-10041",
+      "location": { "latitude": 10.4250, "longitude": 79.3150 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-dindigul-001",
+      "hospital_name": "Demo Dindigul Trauma Centre",
+      "district": "Dindigul",
+      "city": "Dindigul",
+      "address": "Illustrative Plot 1101, Dindigul, Dindigul District, Tamil Nadu",
+      "category": "Trauma",
+      "phone": "+91-00000-10042",
+      "location": { "latitude": 10.3670, "longitude": 77.9800 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-dindigul-002",
+      "hospital_name": "Demo Palani General Emergency Unit",
+      "district": "Dindigul",
+      "city": "Palani",
+      "address": "Illustrative Plot 1102, Palani, Dindigul District, Tamil Nadu",
+      "category": "General Emergency",
+      "phone": "+91-00000-10043",
+      "location": { "latitude": 10.4500, "longitude": 77.5200 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-dindigul-003",
+      "hospital_name": "Demo Oddanchatram Emergency Care Centre",
+      "district": "Dindigul",
+      "city": "Oddanchatram",
+      "address": "Illustrative Plot 1103, Oddanchatram, Dindigul District, Tamil Nadu",
+      "category": "Emergency Care",
+      "phone": "+91-00000-10044",
+      "location": { "latitude": 10.4900, "longitude": 77.7500 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-vellore-001",
+      "hospital_name": "Demo Vellore Multi-Speciality Unit",
+      "district": "Vellore",
+      "city": "Vellore",
+      "address": "Illustrative Plot 1201, Vellore, Vellore District, Tamil Nadu",
+      "category": "Multi-Speciality",
+      "phone": "+91-00000-10045",
+      "location": { "latitude": 12.9165, "longitude": 79.1325 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-vellore-002",
+      "hospital_name": "Demo Gudiyatham Snake Bite Response Unit",
+      "district": "Vellore",
+      "city": "Gudiyatham",
+      "address": "Illustrative Plot 1202, Gudiyatham, Vellore District, Tamil Nadu",
+      "category": "Snake Bite",
+      "phone": "+91-00000-10046",
+      "location": { "latitude": 12.9450, "longitude": 78.8700 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-vellore-003",
+      "hospital_name": "Demo Katpadi General Emergency Centre",
+      "district": "Vellore",
+      "city": "Katpadi",
+      "address": "Illustrative Plot 1203, Katpadi, Vellore District, Tamil Nadu",
+      "category": "General Emergency",
+      "phone": "+91-00000-10047",
+      "location": { "latitude": 12.9700, "longitude": 79.1400 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-kanyakumari-001",
+      "hospital_name": "Demo Nagercoil Emergency Care Unit",
+      "district": "Kanyakumari",
+      "city": "Nagercoil",
+      "address": "Illustrative Plot 1301, Nagercoil, Kanyakumari District, Tamil Nadu",
+      "category": "Emergency Care",
+      "phone": "+91-00000-10048",
+      "location": { "latitude": 8.1833, "longitude": 77.4119 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-kanyakumari-002",
+      "hospital_name": "Demo Kanyakumari Trauma Unit",
+      "district": "Kanyakumari",
+      "city": "Kanyakumari",
+      "address": "Illustrative Plot 1302, Kanyakumari, Kanyakumari District, Tamil Nadu",
+      "category": "Trauma",
+      "phone": "+91-00000-10049",
+      "location": { "latitude": 8.0883, "longitude": 77.5385 },
+      "is_demo": true
+    },
+    {
+      "id": "demo-tn-kanyakumari-003",
+      "hospital_name": "Demo Marthandam General Emergency Centre",
+      "district": "Kanyakumari",
+      "city": "Marthandam",
+      "address": "Illustrative Plot 1303, Marthandam, Kanyakumari District, Tamil Nadu",
+      "category": "General Emergency",
+      "phone": "+91-00000-10050",
+      "location": { "latitude": 8.3140, "longitude": 77.2200 },
+      "is_demo": true
+    }
+  ]
+}
